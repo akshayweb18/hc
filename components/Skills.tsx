@@ -65,7 +65,7 @@ const Skills = () => {
                     className="glass-card p-4 md:p-6 rounded-2xl md:rounded-[2rem] group relative overflow-hidden cursor-default"
                   >
                     <div className="flex items-center gap-4 md:gap-6 mb-4 md:mb-6 relative z-10">
-                      <div className="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-blue-600/20 to-cyan-500/10 flex items-center justify-center text-blue-500 group-hover:from-blue-600 group-hover:to-cyan-400 group-hover:text-white transition-all duration-500">
+                      <div className="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-linear-to-br from-blue-600/20 to-cyan-500/10 flex items-center justify-center text-blue-500 group-hover:from-blue-600 group-hover:to-cyan-400 group-hover:text-white transition-all duration-500">
                         <skill.icon size={24} />
                       </div>
                       <div className="flex-1">
@@ -89,7 +89,7 @@ const Skills = () => {
                         whileInView={{ width: `${skill.percentage}%` }}
                         transition={{ duration: 1.5, delay: 0.2, ease: "easeOut" }}
                         viewport={{ once: true }}
-                        className="h-full bg-gradient-to-r from-blue-600 to-cyan-400 rounded-full"
+                        className="h-full bg-linear-to-r from-blue-600 to-cyan-400 rounded-full"
                       />
                     </div>
                   </motion.div>

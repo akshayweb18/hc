@@ -82,7 +82,7 @@ const FinalYearProject = () => {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
               viewport={{ once: true }}
-              className="flex items-center gap-5 md:gap-8 p-6 md:p-8 rounded-2xl md:rounded-[2.5rem] bg-gradient-to-br from-blue-600/10 to-transparent border border-blue-500/20 backdrop-blur-md"
+              className="flex items-center gap-5 md:gap-8 p-6 md:p-8 rounded-2xl md:rounded-[2.5rem] bg-linear-to-br from-blue-600/10 to-transparent border border-blue-500/20 backdrop-blur-md"
             >
               <div className="w-12 h-12 md:w-16 md:h-16 rounded-xl md:rounded-2xl bg-blue-600 flex items-center justify-center text-white shadow-2xl shrink-0">
                 <CheckCircle size={24} />

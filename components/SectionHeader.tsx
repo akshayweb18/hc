@@ -50,7 +50,7 @@ const SectionHeader = ({ label, title, subtitle, align = "left" }: SectionHeader
         whileInView={{ width: 80 }}
         transition={{ duration: 0.8, delay: 0.3 }}
         viewport={{ once: true }}
-        className="h-1.5 bg-gradient-to-r from-blue-600 to-cyan-400 mt-8 rounded-full"
+        className="h-1.5 bg-linear-to-r from-blue-600 to-cyan-400 mt-8 rounded-full"
       />
     </div>
   );

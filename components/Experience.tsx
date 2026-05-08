@@ -45,7 +45,7 @@ const Experience = () => {
               whileInView={{ width: "100%" }}
               transition={{ duration: 2, ease: "easeInOut" }}
               viewport={{ once: true }}
-              className="h-full bg-gradient-to-r from-blue-600 via-cyan-400 to-blue-600 shadow-[0_0_10px_rgba(59,130,246,0.5)]"
+              className="h-full bg-linear-to-r from-blue-600 via-cyan-400 to-blue-600 shadow-[0_0_10px_rgba(59,130,246,0.5)]"
             />
           </div>
 

@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useScroll, useTransform } from "framer-motion";
+import { motion, useScroll, useTransform, cubicBezier } from "framer-motion";
 import { ArrowRight, User } from "lucide-react";
 import Image from "next/image";
 import { useRef } from "react";
@@ -33,7 +33,7 @@ const Hero = () => {
     visible: {
       opacity: 1,
       y: 0,
-      transition: { duration: 1, ease: [0.16, 1, 0.3, 1] }
+      transition: { duration: 1, ease: cubicBezier(0.16, 1, 0.3, 1) }
     }
   };
 
@@ -42,6 +42,7 @@ const Hero = () => {
       ref={containerRef}
       id="home"
       className="relative min-h-screen overflow-hidden bg-navy-950 gpu-smooth pt-28 pb-4 md:pt-40 md:pb-12 lg:pt-48 lg:pb-16"
+      style={{ position: "relative" }}
     >
       {/* Background Layer with Optimized Parallax */}
       <motion.div style={{ scale, opacity }} className="absolute inset-0 z-0 pointer-events-none">
